@@ -1,5 +1,5 @@
 import { useState, useEffect } from 'react';
-import { Mail, Phone, Linkedin, Github, Menu, X, Code2, Rocket, Award, Heart, Database, Cpu, LucideIcon } from 'lucide-react';
+import { Mail, Phone, Linkedin, Github, Menu, X, Code2, Rocket, Award, Heart, Database, Cpu, Download, LucideIcon } from 'lucide-react';
 import MyProjects from './MyProjects';
 
 export default function Portfolio() {
@@ -11,7 +11,7 @@ export default function Portfolio() {
     const handleScroll = () => {
       setScrolled(window.scrollY > 50);
 
-      const sections = ['home', 'about', 'experience', 'skills', 'projects', 'education'];
+      const sections = ['home', 'about', 'experience', 'skills', 'projects', 'education', 'community'];
       const current = sections.find(section => {
         const element = document.getElementById(section);
         if (element) {
@@ -82,7 +82,7 @@ export default function Portfolio() {
 
           <div className="text-center mb-8">
             <h2 className="text-2xl font-bold text-gray-900 mb-1">Ndaedzo Austin Mukhuba</h2>
-            <p className="text-sm text-gray-700 font-medium">AI/ML Engineer & Full Stack Developer</p>
+            <p className="text-sm text-gray-700 font-medium">AI Engineer & Backend Software Engineer</p>
           </div>
 
           {/* Navigation */}
@@ -93,7 +93,12 @@ export default function Portfolio() {
             <NavLink id="skills" label="Skills" icon={Code2} />
             <NavLink id="projects" label="Projects" icon={Rocket} />
             <NavLink id="education" label="Education" icon={Award} />
+            <NavLink id="community" label="Leadership" icon={Heart} />
           </nav>
+
+          <a href="/assets/NdaedzoAustinMukhuba_CV.pdf" download="NdaedzoAustinMukhuba_CV.pdf" className="flex items-center justify-center gap-2 w-full px-4 py-3 mb-6 rounded-lg bg-gray-900 text-white font-semibold hover:bg-gray-800 transition-colors">
+            <Download size={18} /> Download CV
+          </a>
 
           {/* Contact Info - Compact */}
           <div className="bg-white/20 backdrop-blur-sm rounded-xl p-5 mb-6">
@@ -103,9 +108,9 @@ export default function Portfolio() {
                 <Mail size={16} className="flex-shrink-0" />
                 <span className="truncate">ndaemukhuba@gmail.com</span>
               </a>
-              <a href="tel:+27658987624" className="flex items-center gap-2 text-gray-700 hover:text-gray-900 transition-colors">
+              <a href="tel:+27648134267" className="flex items-center gap-2 text-gray-700 hover:text-gray-900 transition-colors">
                 <Phone size={16} />
-                <span>+27 65 898 7624</span>
+                <span>+27 64 813 4267</span>
               </a>
               <a href="https://linkedin.com/in/ndaedzo-mukhuba-71759033b" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 text-gray-700 hover:text-gray-900 transition-colors">
                 <Linkedin size={16} />
@@ -124,12 +129,12 @@ export default function Portfolio() {
             <div className="space-y-3 text-sm text-gray-700">
               <div>
                 <p className="font-semibold text-gray-900">Education</p>
-                <p>BACHELOR OF COMPUTER AND INFORMATION SCIENCES</p>
+                <p>Bachelor of Computer and Information Sciences in Application Development</p>
                 <p className="text-xs">IIE Varsity College</p>
               </div>
               <div>
                 <p className="font-semibold text-gray-900">Location</p>
-                <p>Johannesburg, South Africa</p>
+                <p>Midrand, South Africa</p>
               </div>
               <div>
                 <p className="font-semibold text-gray-900">Languages</p>
@@ -153,7 +158,7 @@ export default function Portfolio() {
               NDAEDZO AUSTIN MUKHUBA
             </h1>
                <p className="text-2xl md:text-3xl text-gray-300 mb-8">
-              AI/ML Engineer & Full Stack Developer
+              AI Engineer & Backend Software Engineer
             </p>
             <div className="flex flex-wrap gap-4">
               <button
@@ -168,6 +173,9 @@ export default function Portfolio() {
               >
                 About Me
               </button>
+              <a href="/assets/NdaedzoAustinMukhuba_CV.pdf" download="NdaedzoAustinMukhuba_CV.pdf" className="inline-flex items-center gap-2 px-8 py-3 border border-[#D4B5A0] text-[#D4B5A0] font-semibold rounded-lg hover:bg-[#D4B5A0]/10 transition-all duration-300">
+                <Download size={18} /> Download CV
+              </a>
             </div>
           </div>
         </section>
@@ -180,7 +188,7 @@ export default function Portfolio() {
             </div>
             <h2 className="text-4xl md:text-5xl font-bold mb-6 text-gray-900">Building Digital Solutions</h2>
             <p className="text-xl leading-relaxed text-gray-600 mb-8">
-              I’m a Magna Cum Laude Computer and Information Sciences graduate and AI/ML Engineer Graduate Trainee at BETSoftware. I build and evaluate machine-learning systems, computer-vision prototypes and full-stack applications. I care about reliable data, thoughtful user workflows and making AI useful in real products.
+              I’m an AI/ML and backend software engineer with a Bachelor of Computer and Information Sciences in Application Development (Magna Cum Laude, 88.6%). I build Python machine-learning pipelines, generative AI and computer-vision prototypes, microservices and REST APIs. My experience includes Kubernetes, DevOps, CI/CD, Azure deployments, SQL and Docker. I focus on reliable data, careful evaluation and delivering useful systems from model to application.
             </p>
             <div className="grid md:grid-cols-3 gap-6">
               <div className="text-center p-6 bg-gradient-to-br from-gray-50 to-gray-100 rounded-xl">
@@ -284,10 +292,10 @@ export default function Portfolio() {
                   </div>
                   <p className="text-lg text-[#C9A589] font-semibold mb-4">IIE Varsity College</p>
                   <p className="text-gray-600 leading-relaxed mb-3">
-                    Organised and led student activities such as fundraisers and awareness campaigns, contributing to the success of community outreach programs. Coordinated school visits and engaged students in educational activities, including reading and classroom improvement projects.
+                    Led and organized more than 20 community outreach initiatives and fundraising events. Spearheaded the Khumo Primary School library development project, coordinating planning, budgeting, volunteers and delivery milestones.
                   </p>
                   <p className="text-gray-600 leading-relaxed mb-3">
-                    Developed leadership, teamwork, and organisational skills by managing events that fostered meaningful student and community engagement.
+                    Coordinated a 355-book donation drive and interactive literacy sessions at Noordwyk Primary School.
                   </p>
                   <div className="flex flex-wrap gap-2">
                     <span className="px-3 py-1 bg-[#D4B5A0]/10 text-[#8B6F47] rounded-full text-sm font-medium">Leadership</span>
@@ -311,6 +319,15 @@ export default function Portfolio() {
             <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
               <div className="bg-gradient-to-br from-gray-50 to-white p-8 rounded-xl border border-gray-200 hover:border-[#D4B5A0] transition-all duration-300">
                 <Code2 className="text-[#C9A589] mb-4" size={32} />
+                <h3 className="text-xl font-bold mb-4 text-gray-900">Languages</h3>
+                <div className="flex flex-wrap gap-2">
+                  {['Python', 'C#', 'TypeScript', 'JavaScript', 'SQL', 'Java', 'PHP', 'Kotlin', 'HTML/CSS'].map(skill => (
+                    <span key={skill} className="px-4 py-2 bg-[#D4B5A0]/10 text-gray-700 rounded-lg text-sm font-medium">{skill}</span>
+                  ))}
+                </div>
+              </div>
+              <div className="bg-gradient-to-br from-gray-50 to-white p-8 rounded-xl border border-gray-200 hover:border-[#D4B5A0] transition-all duration-300">
+                <Code2 className="text-[#C9A589] mb-4" size={32} />
                 <h3 className="text-xl font-bold mb-4 text-gray-900">Frontend</h3>
                 <div className="flex flex-wrap gap-2">
                   {['React', 'TypeScript', 'JavaScript', 'HTML/CSS', 'Vue.js'].map(skill => (
@@ -325,7 +342,7 @@ export default function Portfolio() {
                 <Rocket className="text-[#C9A589] mb-4" size={32} />
                 <h3 className="text-xl font-bold mb-4 text-gray-900">Backend</h3>
                 <div className="flex flex-wrap gap-2">
-                  {['ASP.NET Core/MVC', 'REST APIs', 'Node.js', 'Laravel', 'PHP'].map(skill => (
+                  {['Microservices', 'ASP.NET Core/MVC', 'REST APIs', 'Node.js', 'Laravel', 'Entity Framework'].map(skill => (
                     <span key={skill} className="px-4 py-2 bg-[#D4B5A0]/10 text-gray-700 rounded-lg text-sm font-medium">
                       {skill}
                     </span>
@@ -337,7 +354,7 @@ export default function Portfolio() {
                 <Cpu className="text-[#C9A589] mb-4" size={32} />
                 <h3 className="text-xl font-bold mb-4 text-gray-900">AI/ML & Data Science</h3>
                 <div className="flex flex-wrap gap-2">
-                  {['Python', 'PyTorch', 'scikit-learn', 'LightGBM', 'DINOv2', 'Embeddings', 'Feature Engineering', 'Model Evaluation'].map(skill => (
+                  {['Generative AI', 'PyTorch', 'scikit-learn', 'LightGBM', 'DINOv2 / Vision Transformers', 'Embeddings', 'Feature Engineering', 'Model Evaluation', 'LLM Fundamentals', 'Data Science'].map(skill => (
                     <span key={skill} className="px-4 py-2 bg-[#D4B5A0]/10 text-gray-700 rounded-lg text-sm font-medium">
                       {skill}
                     </span>
@@ -361,7 +378,7 @@ export default function Portfolio() {
                 <Heart className="text-[#C9A589] mb-4" size={32} />
                 <h3 className="text-xl font-bold mb-4 text-gray-900">DevOps & Tools</h3>
                 <div className="flex flex-wrap gap-2">
-                  {['Git', 'Docker', 'Azure', 'AWS', 'Google Cloud', 'Linux', 'CI/CD'].map(skill => (
+                  {['Kubernetes', 'DevOps', 'Git / GitHub', 'Docker', 'Azure', 'AWS', 'Google Cloud', 'Linux', 'CI/CD', 'Unit Testing', 'Agile/Scrum', 'System Design'].map(skill => (
                     <span key={skill} className="px-4 py-2 bg-[#D4B5A0]/10 text-gray-700 rounded-lg text-sm font-medium">
                       {skill}
                     </span>
@@ -388,10 +405,34 @@ export default function Portfolio() {
                 <div>
                   <h3 className="text-xl font-bold text-gray-900 mb-1">BACHELOR OF COMPUTER AND INFORMATION SCIENCES IN APPLICATION DEVELOPMENT</h3>
                   <p className="text-gray-600">IIE Varsity College</p>
-                  <p className="text-sm text-gray-500 mt-1">Application Development · Conferred May 2026 · Magna Cum Laude · 88.6% cumulative average</p>
-                  <p className="text-sm font-semibold text-[#C9A589] mt-2">Distinction in all 24 curriculum modules</p>
+                  <p className="text-sm text-gray-500 mt-1">Emeris (IIE Varsity College) · Requirements completed 31 December 2025 · Conferred May 2026</p>
+                  <p className="text-sm text-gray-500 mt-1">Computer Science, Software Engineering, Information Systems and Research for ICT · 360 credits · NQF Level 7</p>
+                  <p className="text-sm font-semibold text-[#C9A589] mt-2">Magna Cum Laude · 88.6% average · Distinction in 24 of 24 modules</p>
                 </div>
               </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Achievements and Community */}
+        <section id="community" className="px-8 py-20 md:px-16 lg:px-24 bg-gradient-to-b from-gray-50 to-white">
+          <div className="max-w-4xl mx-auto">
+            <div className="inline-block mb-4 px-4 py-1 bg-[#D4B5A0]/10 rounded-full">
+              <p className="text-[#C9A589] text-sm font-semibold uppercase tracking-wide">Achievements & Community</p>
+            </div>
+            <h2 className="text-4xl md:text-5xl font-bold mb-12 text-gray-900">Beyond the Code</h2>
+            <div className="grid md:grid-cols-2 gap-6">
+              <article className="bg-white p-8 rounded-xl shadow-lg border border-gray-100">
+                <Award className="text-[#C9A589] mb-4" size={32} />
+                <h3 className="text-xl font-bold text-gray-900 mb-3">Academic Distinction</h3>
+                <p className="text-gray-600 leading-relaxed">Graduated Magna Cum Laude with distinctions in all 24 curriculum modules and an 88.6% cumulative average. Earned 100% in Information Systems 3E, 96% in Programming 2B and 93% in Introduction to Research for ICT.</p>
+              </article>
+              <article className="bg-white p-8 rounded-xl shadow-lg border border-gray-100">
+                <Heart className="text-[#C9A589] mb-4" size={32} />
+                <h3 className="text-xl font-bold text-gray-900 mb-3">Vice Chairperson, VC Cares</h3>
+                <p className="text-gray-600 leading-relaxed mb-3">Led more than 20 outreach and fundraising initiatives and coordinated volunteers, budgets and delivery for community projects, including the Khumo Primary School library.</p>
+                <p className="text-gray-600 leading-relaxed">Coordinated a 355-book donation drive and literacy sessions at Noordwyk Primary School.</p>
+              </article>
             </div>
           </div>
         </section>
