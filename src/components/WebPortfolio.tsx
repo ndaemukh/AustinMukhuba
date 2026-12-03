@@ -180,20 +180,20 @@ export default function Portfolio() {
             </div>
             <h2 className="text-4xl md:text-5xl font-bold mb-6 text-gray-900">Building Digital Solutions</h2>
             <p className="text-xl leading-relaxed text-gray-600 mb-8">
-              I'm a dedicated and passionate Full Stack Developer with a deep expertise in modern web technologies and emerging fields like AI and blockchain. My skill set spans the entire development lifecycle, from designing intuitive front-end interfaces to building robust and scalable back-end systems.
+              I’m a Magna Cum Laude Computer and Information Sciences graduate and AI/ML Engineer Graduate Trainee at BETSoftware. I build and evaluate machine-learning systems, computer-vision prototypes and full-stack applications. I care about reliable data, thoughtful user workflows and making AI useful in real products.
             </p>
             <div className="grid md:grid-cols-3 gap-6">
               <div className="text-center p-6 bg-gradient-to-br from-gray-50 to-gray-100 rounded-xl">
-                <div className="text-4xl font-bold text-[#C9A589] mb-2">1+</div>
-                <div className="text-gray-600 font-medium">Years Experience</div>
+                <div className="text-4xl font-bold text-[#C9A589] mb-2">3</div>
+                <div className="text-gray-600 font-medium">Industry Roles</div>
               </div>
               <div className="text-center p-6 bg-gradient-to-br from-gray-50 to-gray-100 rounded-xl">
-                <div className="text-4xl font-bold text-[#C9A589] mb-2">12+</div>
-                <div className="text-gray-600 font-medium">Projects Completed</div>
+                <div className="text-4xl font-bold text-[#C9A589] mb-2">3</div>
+                <div className="text-gray-600 font-medium">Featured ML Projects</div>
               </div>
               <div className="text-center p-6 bg-gradient-to-br from-gray-50 to-gray-100 rounded-xl">
-                <div className="text-4xl font-bold text-[#C9A589] mb-2">15+</div>
-                <div className="text-gray-600 font-medium">Technologies Mastered</div>
+                <div className="text-4xl font-bold text-[#C9A589] mb-2">24/24</div>
+                <div className="text-gray-600 font-medium">Modules with Distinction</div>
               </div>
             </div>
           </div>
@@ -213,17 +213,17 @@ export default function Portfolio() {
                 <div className="bg-white p-8 rounded-xl shadow-lg hover:shadow-2xl transition-all duration-300">
                   <div className="flex justify-between items-start mb-3 flex-wrap gap-2">
                     <h3 className="text-2xl font-bold text-gray-900">AI/ML Engineer Graduate Trainee</h3>
-                    <span className="px-4 py-1 bg-[#D4B5A0]/20 text-[#8B6F47] text-sm font-semibold rounded-full">Feb 2026 - Present · 4 mos</span>
+                    <span className="px-4 py-1 bg-[#D4B5A0]/20 text-[#8B6F47] text-sm font-semibold rounded-full">February 2026 - Present</span>
                   </div>
-                  <p className="text-lg text-[#C9A589] font-semibold mb-4">BETSoftware · Full-time</p>
+                  <p className="text-lg text-[#C9A589] font-semibold mb-4">BETSoftware</p>
                   <p className="text-gray-600 leading-relaxed mb-3">
-                    Joined as an AI/ML graduate trainee, gaining foundational experience applying machine learning in a commercial betting context. Contributed to projects spanning customer analytics, risk modelling, and automated reporting. Developed practical skills in Python, data wrangling, and model development while learning how AI-driven insights influence pricing, marketing, and compliance decisions. Worked alongside senior data scientists and engineers, building both technical ability and an understanding of how responsible, regulated businesses leverage data ethically.
+                    Engineer and evaluate predictive systems, computer-vision prototypes and compliance platforms. Built an automated horse-racing pipeline and feature store for runner-level win and top-three probabilities; developed a face-embedding retrieval proof of concept for human-reviewed fraud investigations; and co-engineered an internal Gifting, Hospitality and Entertainment compliance dashboard. Also refactored a legacy chatbot frontend into a reusable React component library.
                   </p>
                   <div className="flex flex-wrap gap-2">
                     <span className="px-3 py-1 bg-[#D4B5A0]/10 text-[#8B6F47] rounded-full text-sm font-medium">Python</span>
                     <span className="px-3 py-1 bg-[#D4B5A0]/10 text-[#8B6F47] rounded-full text-sm font-medium">Machine Learning</span>
-                    <span className="px-3 py-1 bg-[#D4B5A0]/10 text-[#8B6F47] rounded-full text-sm font-medium">Data Wrangling</span>
-                    <span className="px-3 py-1 bg-[#D4B5A0]/10 text-[#8B6F47] rounded-full text-sm font-medium">Analytics</span>
+                    <span className="px-3 py-1 bg-[#D4B5A0]/10 text-[#8B6F47] rounded-full text-sm font-medium">Computer Vision</span>
+                    <span className="px-3 py-1 bg-[#D4B5A0]/10 text-[#8B6F47] rounded-full text-sm font-medium">React · TypeScript</span>
                   </div>
                 </div>
               </div>
@@ -232,21 +232,21 @@ export default function Portfolio() {
                 <div className="absolute -left-2 top-0 w-4 h-4 bg-[#C9A589] rounded-full ring-4 ring-white"></div>
                 <div className="bg-white p-8 rounded-xl shadow-lg hover:shadow-2xl transition-all duration-300">
                   <div className="flex justify-between items-start mb-3 flex-wrap gap-2">
-                    <h3 className="text-2xl font-bold text-gray-900">Full-Stack .NET Developer</h3>
+                    <h3 className="text-2xl font-bold text-gray-900">Full-Stack Developer</h3>
                     <span className="px-4 py-1 bg-[#D4B5A0]/20 text-[#8B6F47] text-sm font-semibold rounded-full">March 2025 – November 2025</span>
                   </div>
-                  <p className="text-lg text-[#C9A589] font-semibold mb-4">Emeris</p>
+                  <p className="text-lg text-[#C9A589] font-semibold mb-4">IIE Varsity College</p>
                   <p className="text-gray-600 leading-relaxed mb-3">
-                    Delivered multiple production-grade web and cross-platform applications for external companies using C#, ASP.NET MVC/Core, Web API, and .NET MAUI. Built and maintained scalable backend services with RESTful APIs and integrated PostgreSQL/MySQL databases.
+                    Built and maintained enterprise applications for staff and student administration using C#, ASP.NET Core/MVC, Entity Framework and PostgreSQL/MySQL. Designed relational schemas and REST APIs, and developed responsive interfaces.
                   </p>
                   <p className="text-gray-600 leading-relaxed mb-3">
-                    Developed responsive front-end and customized UI themes. Owned end-to-end feature delivery from requirements gathering to Azure/cloud deployment. Applied Git version control, code reviews, and agile methodologies daily.
+                    Supported Azure deployments, CI/CD, automated unit tests, bug fixes and peer code reviews to help maintain reliable production services.
                   </p>
                   <div className="flex flex-wrap gap-2">
                     <span className="px-3 py-1 bg-[#D4B5A0]/10 text-[#8B6F47] rounded-full text-sm font-medium">C#</span>
                     <span className="px-3 py-1 bg-[#D4B5A0]/10 text-[#8B6F47] rounded-full text-sm font-medium">ASP.NET MVC/Core</span>
                     <span className="px-3 py-1 bg-[#D4B5A0]/10 text-[#8B6F47] rounded-full text-sm font-medium">Web API</span>
-                    <span className="px-3 py-1 bg-[#D4B5A0]/10 text-[#8B6F47] rounded-full text-sm font-medium">.NET MAUI</span>
+                    <span className="px-3 py-1 bg-[#D4B5A0]/10 text-[#8B6F47] rounded-full text-sm font-medium">Azure · CI/CD</span>
                     <span className="px-3 py-1 bg-[#D4B5A0]/10 text-[#8B6F47] rounded-full text-sm font-medium">SQL</span>
                   </div>
                 </div>
@@ -261,10 +261,10 @@ export default function Portfolio() {
                   </div>
                   <p className="text-lg text-[#C9A589] font-semibold mb-4">ISA Holdings</p>
                   <p className="text-gray-600 leading-relaxed mb-3">
-                    Developed full-stack web applications using modern MVC frameworks (Laravel/Vue.js) – strong foundation in clean architecture, plugin systems, and RESTful services. Designed and optimized relational databases (MySQL/PostgreSQL).
+                    Developed and deployed a Laravel and Vue.js time-series client analytics dashboard. Structured and tuned PostgreSQL and MySQL tables and queries used for scheduled analytics and client reports.
                   </p>
                   <p className="text-gray-600 leading-relaxed mb-3">
-                    Performed server setup, deployment, and troubleshooting on Linux environments.
+                    Configured, deployed and troubleshot backend services on Linux to support stable API performance.
                   </p>
                   <div className="flex flex-wrap gap-2">
                     <span className="px-3 py-1 bg-[#D4B5A0]/10 text-[#8B6F47] rounded-full text-sm font-medium">PHP</span>
@@ -313,7 +313,7 @@ export default function Portfolio() {
                 <Code2 className="text-[#C9A589] mb-4" size={32} />
                 <h3 className="text-xl font-bold mb-4 text-gray-900">Frontend</h3>
                 <div className="flex flex-wrap gap-2">
-                  {['React.js', 'TypeScript', 'Tailwind CSS', 'HTML5', 'CSS3', 'Vue.js', 'Flutter'].map(skill => (
+                  {['React', 'TypeScript', 'JavaScript', 'HTML/CSS', 'Vue.js'].map(skill => (
                     <span key={skill} className="px-4 py-2 bg-[#D4B5A0]/10 text-gray-700 rounded-lg text-sm font-medium">
                       {skill}
                     </span>
@@ -325,7 +325,7 @@ export default function Portfolio() {
                 <Rocket className="text-[#C9A589] mb-4" size={32} />
                 <h3 className="text-xl font-bold mb-4 text-gray-900">Backend</h3>
                 <div className="flex flex-wrap gap-2">
-                  {['ASP.Net Core', 'Django', 'Flask', 'Python', 'Laravel', 'PHP'].map(skill => (
+                  {['ASP.NET Core/MVC', 'REST APIs', 'Node.js', 'Laravel', 'PHP'].map(skill => (
                     <span key={skill} className="px-4 py-2 bg-[#D4B5A0]/10 text-gray-700 rounded-lg text-sm font-medium">
                       {skill}
                     </span>
@@ -337,7 +337,7 @@ export default function Portfolio() {
                 <Cpu className="text-[#C9A589] mb-4" size={32} />
                 <h3 className="text-xl font-bold mb-4 text-gray-900">AI/ML & Data Science</h3>
                 <div className="flex flex-wrap gap-2">
-                  {['Python', 'Scikit-learn', 'Pandas', 'NumPy', 'Machine Learning', 'Data Wrangling', 'Model Development', 'Analytics'].map(skill => (
+                  {['Python', 'PyTorch', 'scikit-learn', 'LightGBM', 'DINOv2', 'Embeddings', 'Feature Engineering', 'Model Evaluation'].map(skill => (
                     <span key={skill} className="px-4 py-2 bg-[#D4B5A0]/10 text-gray-700 rounded-lg text-sm font-medium">
                       {skill}
                     </span>
@@ -349,7 +349,7 @@ export default function Portfolio() {
                 <Database className="text-[#C9A589] mb-4" size={32} />
                 <h3 className="text-xl font-bold mb-4 text-gray-900">Databases</h3>
                 <div className="flex flex-wrap gap-2">
-                  {['PostgreSQL', 'MongoDB', 'SSMS', 'MySQL'].map(skill => (
+                  {['PostgreSQL', 'MySQL', 'MongoDB', 'Oracle', 'Redis'].map(skill => (
                     <span key={skill} className="px-4 py-2 bg-[#D4B5A0]/10 text-gray-700 rounded-lg text-sm font-medium">
                       {skill}
                     </span>
@@ -361,7 +361,7 @@ export default function Portfolio() {
                 <Heart className="text-[#C9A589] mb-4" size={32} />
                 <h3 className="text-xl font-bold mb-4 text-gray-900">DevOps & Tools</h3>
                 <div className="flex flex-wrap gap-2">
-                  {['Git', 'Docker', 'Azure', 'VS Code', 'Postman', 'Linux'].map(skill => (
+                  {['Git', 'Docker', 'Azure', 'AWS', 'Google Cloud', 'Linux', 'CI/CD'].map(skill => (
                     <span key={skill} className="px-4 py-2 bg-[#D4B5A0]/10 text-gray-700 rounded-lg text-sm font-medium">
                       {skill}
                     </span>
@@ -386,10 +386,10 @@ export default function Portfolio() {
               <div className="flex items-start gap-6 p-6 bg-gradient-to-r from-[#D4B5A0]/5 to-transparent rounded-xl border-l-4 border-[#C9A589] hover:shadow-lg transition-all duration-300">
                 <Award className="text-[#C9A589] flex-shrink-0" size={28} />
                 <div>
-                  <h3 className="text-xl font-bold text-gray-900 mb-1">BACHELOR OF COMPUTER AND INFORMATION SCIENCES</h3>
+                  <h3 className="text-xl font-bold text-gray-900 mb-1">BACHELOR OF COMPUTER AND INFORMATION SCIENCES IN APPLICATION DEVELOPMENT</h3>
                   <p className="text-gray-600">IIE Varsity College</p>
-                  <p className="text-sm text-gray-500 mt-1">Comprehensive degree covering computer science fundamentals, information systems, and modern development practices</p>
-                  <p className="text-sm font-semibold text-[#C9A589] mt-2">Graduated top of my class</p>
+                  <p className="text-sm text-gray-500 mt-1">Application Development · Conferred May 2026 · Magna Cum Laude · 88.6% cumulative average</p>
+                  <p className="text-sm font-semibold text-[#C9A589] mt-2">Distinction in all 24 curriculum modules</p>
                 </div>
               </div>
             </div>
@@ -413,7 +413,7 @@ export default function Portfolio() {
               </a>
             </div>
             <div className="border-t border-gray-800 pt-8">
-              <p className="text-sm">© 2024 Ndaedzo Austin Mukhuba. All rights reserved.</p>
+              <p className="text-sm">© 2026 Ndaedzo Austin Mukhuba. All rights reserved.</p>
               <p className="text-sm mt-2 text-gray-500">Built with React & Tailwind CSS</p>
             </div>
           </div>

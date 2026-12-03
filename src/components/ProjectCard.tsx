@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion'
-import { Github, Eye, ArrowUpRight } from 'lucide-react'
+import { Eye, ArrowUpRight } from 'lucide-react'
 
 interface ProjectCardProps {
   image: string
@@ -38,7 +38,7 @@ const ProjectCard = ({ image, title, description, githubLink, demoLink, tags }: 
             whileHover={{ scale: 1.1 }}
             whileTap={{ scale: 0.95 }}
           >
-            <Github className="w-4 h-4" />
+            <ArrowUpRight className="w-4 h-4" />
           </motion.a>
           
           {demoLink !== '#' && (
@@ -103,8 +103,8 @@ const ProjectCard = ({ image, title, description, githubLink, demoLink, tags }: 
             whileHover={{ scale: 1.02 }}
             whileTap={{ scale: 0.98 }}
           >
-            <Github className="w-4 h-4" />
-            <span>Code</span>
+            <ArrowUpRight className="w-4 h-4" />
+            <span>Project details</span>
             <ArrowUpRight className="w-4 h-4 group-hover/link:translate-x-1 group-hover/link:-translate-y-1 transition-transform" />
           </motion.a>
           

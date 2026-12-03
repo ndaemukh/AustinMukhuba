@@ -2,260 +2,44 @@ import { useState } from 'react'
 import { motion } from 'framer-motion'
 import ProjectCard from './ProjectCard'
 
-type ProjectCategory = 'all' | 'gen-ai' | 'ml' | 'ai-eng' | 'mlops' | 'react' | 'django' | 'python'
+type ProjectCategory = 'all' | 'ml'
 
 const projects = [
   {
     id: 1,
-    category: 'gen-ai',
-    title: 'AI Chatbot with RAG',
-    description: 'Retrieval-Augmented Generation chatbot that combines LLM capabilities with vector knowledge base retrieval for accurate, context-aware responses.',
+    category: 'ml',
+    title: 'Enveda CASMI 2026 - Molecule Identification',
+    description: 'Built calibrated asymmetric precursor-mass filtering and LightGBM ranking for identifying 2D structures from MS/MS spectra. Reduced the candidate search space by about 34% at over 99% recall; achieved 0.472 MRR@25.',
     image: 'https://picsum.photos/400/252',
-    githubLink: 'https://github.com/ndaemukh/ai-chatbot-rag',
+    githubLink: 'https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra/leaderboard',
     demoLink: '#',
-    tags: ['RAG', 'LangChain', 'OpenAI', 'Vector Search', 'ChromaDB', 'Python']
+    tags: ['Python', 'LightGBM', 'Ranking', 'Feature Engineering', 'MRR@25: 0.472']
   },
   {
     id: 2,
-    category: 'ai-eng',
-    title: 'AI Code Review Assistant',
-    description: 'Automated code review tool that analyzes pull requests for bugs, style issues, and security vulnerabilities using AST parsing and AI-powered analysis.',
+    category: 'ml',
+    title: 'RSNA Knee Abnormality Detection',
+    description: 'Built a DICOM-based pipeline to classify 12 study-level conditions across 4,407 knee MRI studies using report-derived soft labels and a DINOv2 vision transformer. Achieved 0.8927 reader AUC.',
     image: 'https://picsum.photos/400/253',
-    githubLink: 'https://github.com/ndaemukh/ai-code-review-assistant',
+    githubLink: 'https://www.kaggle.com/competitions/rsna-knee-abnormality-detection/leaderboard',
     demoLink: '#',
-    tags: ['AST Parsing', 'Static Analysis', 'Python', 'Git Hooks', 'Automation']
+    tags: ['PyTorch', 'DINOv2', 'Computer Vision', 'DICOM', 'AUC: 0.8927']
   },
   {
     id: 3,
-    category: 'gen-ai',
-    title: 'AI Content Generator',
-    description: 'Intelligent content generation platform leveraging LLMs to create marketing copy, blog posts, and brand profiles with customizable voice and tone.',
+    category: 'ml',
+    title: 'Verifiable Quantum Circuit Compilation',
+    description: 'Developed a salt-robust multi-component portfolio for DF-THC block encoding of the FeMoCo Hamiltonian, reducing compiler cost by about 10x against the baseline with reproducible cryptographic verification.',
     image: 'https://picsum.photos/400/254',
-    githubLink: 'https://github.com/ndaemukh/ai-content-generator',
+    githubLink: 'https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation/leaderboard',
     demoLink: '#',
-    tags: ['GPT', 'Prompt Engineering', 'NLP', 'Content Generation', 'Python']
-  },
-  {
-    id: 4,
-    category: 'gen-ai',
-    title: 'AI Image Generator',
-    description: 'Stable Diffusion-powered image generation application with local studio, batch processing, LoRA support, and variation generation capabilities.',
-    image: 'https://picsum.photos/400/255',
-    githubLink: 'https://github.com/ndaemukh/ai-image-generator-app',
-    demoLink: '#',
-    tags: ['Stable Diffusion', 'Diffusers', 'LoRA', 'PyTorch', 'Computer Vision', 'Python']
-  },
-  {
-    id: 5,
-    category: 'ml',
-    title: 'AI-Powered Financial Forecasting',
-    description: 'Advanced financial forecasting system using gradient boosting and time series models for price prediction, backtesting, and portfolio analysis.',
-    image: 'https://picsum.photos/400/256',
-    githubLink: 'https://github.com/ndaemukh/ai-powered-financial-forecasting',
-    demoLink: '#',
-    tags: ['XGBoost', 'Time Series', 'Prophet', 'Backtesting', 'Feature Engineering', 'Python']
-  },
-  {
-    id: 6,
-    category: 'ml',
-    title: 'Customer Churn Prediction',
-    description: 'ML-based churn prediction system that analyzes customer behavior patterns to identify at-risk accounts using ensemble classification models.',
-    image: 'https://picsum.photos/400/257',
-    githubLink: 'https://github.com/ndaemukh/customer-churn-prediction',
-    demoLink: '#',
-    tags: ['Random Forest', 'XGBoost', 'Classification', 'Feature Engineering', 'SMOTE', 'Python']
-  },
-  {
-    id: 7,
-    category: 'mlops',
-    title: 'End-to-End MLOps Platform',
-    description: 'Comprehensive MLOps platform with experiment tracking, model registry, DVC pipeline orchestration, and CI/CD integration for production ML workflows.',
-    image: 'https://picsum.photos/400/258',
-    githubLink: 'https://github.com/ndaemukh/end-to-end-mlops-platform',
-    demoLink: '#',
-    tags: ['MLflow', 'DVC', 'Airflow', 'Docker', 'Experiment Tracking', 'CI/CD']
-  },
-  {
-    id: 8,
-    category: 'ml',
-    title: 'Fake News Detection System',
-    description: 'NLP-driven fake news detection system using TF-IDF vectorization and ensemble classifiers to identify misinformation in news articles.',
-    image: 'https://picsum.photos/400/259',
-    githubLink: 'https://github.com/ndaemukh/fake-news-detection-system',
-    demoLink: '#',
-    tags: ['TF-IDF', 'NLP', 'Ensemble Learning', 'Scikit-learn', 'Text Classification', 'Python']
-  },
-  {
-    id: 9,
-    category: 'ml',
-    title: 'House Price Prediction',
-    description: 'ML-powered regression system for house price estimation using feature engineering, regularization, and comprehensive data preprocessing pipelines.',
-    image: 'https://picsum.photos/400/260',
-    githubLink: 'https://github.com/ndaemukh/house-price-prediction',
-    demoLink: '#',
-    tags: ['Ridge Regression', 'Lasso', 'Feature Engineering', 'Pandas', 'Scikit-learn', 'Python']
-  },
-  {
-    id: 10,
-    category: 'ml',
-    title: 'Image Classification App',
-    description: 'Waste classification system using transfer learning with torchvision models (ResNet, EfficientNet) to categorize recyclable materials from images.',
-    image: 'https://picsum.photos/400/261',
-    githubLink: 'https://github.com/ndaemukh/image-classification-app',
-    demoLink: '#',
-    tags: ['PyTorch', 'ResNet', 'Transfer Learning', 'EfficientNet', 'Computer Vision', 'Python']
-  },
-  {
-    id: 11,
-    category: 'mlops',
-    title: 'ML Model Deployment Pipeline',
-    description: 'End-to-end ML model deployment pipeline with Docker containerization, FastAPI REST serving, and CI/CD automation via GitHub Actions.',
-    image: 'https://picsum.photos/400/262',
-    githubLink: 'https://github.com/ndaemukh/ml-model-deployment-pipeline',
-    demoLink: '#',
-    tags: ['FastAPI', 'Docker', 'GitHub Actions', 'REST API', 'CI/CD', 'Python']
-  },
-  {
-    id: 12,
-    category: 'ml',
-    title: 'Movie Recommendation System',
-    description: 'Hybrid recommendation engine combining collaborative filtering and content-based approaches to suggest movies based on user preferences.',
-    image: 'https://picsum.photos/400/263',
-    githubLink: 'https://github.com/ndaemukh/movie-recommendation-system',
-    demoLink: '#',
-    tags: ['Collaborative Filtering', 'Matrix Factorization', 'SVD', 'Content-Based', 'Pandas', 'Python']
-  },
-  {
-    id: 13,
-    category: 'gen-ai',
-    title: 'Multi-Agent AI Assistant',
-    description: 'Sophisticated multi-agent AI system where specialized agents collaborate autonomously on complex tasks including research, analysis, and content generation.',
-    image: 'https://picsum.photos/400/264',
-    githubLink: 'https://github.com/ndaemukh/multi-agent-ai-assistant',
-    demoLink: '#',
-    tags: ['Multi-Agent', 'LangChain', 'LLM', 'Orchestration', 'Tool Use', 'Python']
-  },
-  {
-    id: 14,
-    category: 'ml',
-    title: 'Real-Time Object Detection',
-    description: 'YOLOv8-based real-time object detection system with video stream processing, image annotation, and benchmark evaluation pipelines.',
-    image: 'https://picsum.photos/400/265',
-    githubLink: 'https://github.com/ndaemukh/real-time-object-detection-system',
-    demoLink: '#',
-    tags: ['YOLOv8', 'PyTorch', 'Computer Vision', 'OpenCV', 'Real-Time Inference', 'Python']
-  },
-  {
-    id: 15,
-    category: 'ai-eng',
-    title: 'Resume Screening AI',
-    description: 'AI-powered resume screening tool that automatically matches candidate resumes with job descriptions using NLP-based skill extraction and text matching.',
-    image: 'https://picsum.photos/400/266',
-    githubLink: 'https://github.com/ndaemukh/resume-screening-ai',
-    demoLink: '#',
-    tags: ['NLP', 'TF-IDF', 'Cosine Similarity', 'Text Extraction', 'Python']
-  },
-  {
-    id: 16,
-    category: 'gen-ai',
-    title: 'Voice AI Assistant',
-    description: 'Voice-activated AI assistant with speech recognition, natural language understanding, and text-to-speech for interactive voice conversations.',
-    image: 'https://picsum.photos/400/267',
-    githubLink: 'https://github.com/ndaemukh/voice-ai-assistant',
-    demoLink: '#',
-    tags: ['Whisper', 'TTS', 'Speech Recognition', 'NLP', 'Audio Processing', 'Python']
-  },
-  {
-    id: 17,
-    category: 'django',
-    title: 'Secure File Transfer System',
-    description: 'A secure file transfer application with end-to-end encryption, user authentication, and progress tracking for safe file sharing.',
-    image: 'https://picsum.photos/400/268',
-    githubLink: 'https://github.com/ndaemukh/Secure-File-Transfer-System',
-    demoLink: '#',
-    tags: ['Django', 'Python', 'Tailwind CSS', 'Cryptography']
-  },
-  {
-    id: 18,
-    category: 'react',
-    title: 'WeatherView',
-    description: 'Real-time weather application providing current conditions and forecasts for cities worldwide with a modern, responsive interface.',
-    image: 'https://picsum.photos/400/269',
-    githubLink: 'https://github.com/ndaemukh/Weather-Forecast-App',
-    demoLink: '#',
-    tags: ['React', 'TypeScript', 'Tailwind CSS', 'OpenWeatherMap API']
-  },
-  {
-    id: 19,
-    category: 'django',
-    title: 'ThriftStore',
-    description: 'Full-stack e-commerce platform with features like product browsing, cart management, and secure payment processing built with React and Django.',
-    image: 'https://picsum.photos/400/270',
-    githubLink: 'https://github.com/ndaemukh/E-commerce-Web-App-2',
-    demoLink: '#',
-    tags: ['Django', 'React', 'PostgreSQL', 'RESTful API']
-  },
-  {
-    id: 20,
-    category: 'react',
-    title: 'HabitForge',
-    description: 'Modern habit tracking application helping users build and maintain positive habits through an engaging interface with local storage persistence.',
-    image: 'https://picsum.photos/400/271',
-    githubLink: 'https://github.com/ndaemukh/habit-tracking-application',
-    demoLink: '#',
-    tags: ['React', 'TypeScript', 'Tailwind CSS', 'LocalStorage']
-  },
-  {
-    id: 21,
-    category: 'python',
-    title: 'Simple Firewall',
-    description: 'Python-based firewall application for blocking specific IP addresses and ports with real-time traffic monitoring and a Tkinter GUI.',
-    image: 'https://picsum.photos/400/272',
-    githubLink: 'https://github.com/ndaemukh/FirewallApp',
-    demoLink: '#',
-    tags: ['Python', 'Tkinter', 'Scapy', 'Network Security']
-  },
-  {
-    id: 22,
-    category: 'react',
-    title: 'SocialSpark',
-    description: 'Modern social media application enabling users to connect, share thoughts, and engage with others through a streamlined, responsive interface.',
-    image: 'https://picsum.photos/400/273',
-    githubLink: 'https://github.com/ndaemukh/Social-Media-Platform',
-    demoLink: '#',
-    tags: ['React', 'TypeScript', 'Tailwind CSS', 'Framer Motion']
-  },
-  {
-    id: 23,
-    category: 'react',
-    title: 'Soundwave',
-    description: 'Spotify-inspired music streaming interface with playlist management, search, and an interactive audio player experience.',
-    image: 'https://picsum.photos/400/274',
-    githubLink: 'https://github.com/ndaemukh/Soundwave-Spotify-Clone',
-    demoLink: '#',
-    tags: ['React', 'TypeScript', 'Tailwind CSS', 'Audio Player']
-  },
-  {
-    id: 24,
-    category: 'python',
-    title: 'OpenCanary Honeypot',
-    description: 'A multi-service honeypot system that emulates network services to detect and log unauthorized access attempts with Valkey event processing.',
-    image: 'https://picsum.photos/400/275',
-    githubLink: 'https://github.com/ndaemukh/opencanary_withvalkey',
-    demoLink: '#',
-    tags: ['Python', 'Security', 'Honeypot', 'Docker', 'Network Monitoring']
+    tags: ['Optimization', 'Quantum Computing', 'Verification', 'Compiler cost: about 10x lower']
   }
 ]
 
 const categoryConfig = {
   all: { label: 'All Projects', color: 'from-slate-500 to-gray-600', bgColor: 'from-slate-100 to-gray-200' },
-  'gen-ai': { label: 'Generative AI', color: 'from-fuchsia-500 to-pink-500', bgColor: 'from-fuchsia-100 to-pink-100' },
   ml: { label: 'Machine Learning', color: 'from-blue-600 to-indigo-600', bgColor: 'from-blue-100 to-indigo-100' },
-  'ai-eng': { label: 'AI Engineering', color: 'from-cyan-500 to-teal-500', bgColor: 'from-cyan-100 to-teal-100' },
-  mlops: { label: 'MLOps', color: 'from-orange-500 to-red-500', bgColor: 'from-orange-100 to-red-100' },
-  react: { label: 'React', color: 'from-sky-500 to-blue-500', bgColor: 'from-sky-100 to-blue-100' },
-  django: { label: 'Django', color: 'from-green-600 to-emerald-600', bgColor: 'from-green-100 to-emerald-100' },
-  python: { label: 'Python', color: 'from-yellow-500 to-amber-500', bgColor: 'from-yellow-100 to-amber-100' }
 }
 
 const MyProjects = () => {
